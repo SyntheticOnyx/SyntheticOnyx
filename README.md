@@ -51,11 +51,11 @@ I build **2D games, gameplay mechanics, and game-related systems**, combining co
     </td>
     <td width="50%" valign="top">
       <br/>
-      <p><strong><a href="https://github.com">Onyx Recruitment Helper</a></strong></p>
+      <p><strong><a href="https://github.com/SyntheticOnyx/OnyxRecruitmentHelper">Onyx Recruitment Helper</a></strong></p>
       <p>An open-source Arknights recruitment helper for Windows built with C# and WPF (.NET 10), featuring instant screen-tag OCR and rarity-sorted operator combinations.</p>
       <p>
         <code>C#</code> · <code>MIT</code><br/>
-        <a href="https://github.com">Repository</a> · <a href="https://github.com">Builds</a>
+        <a href="https://github.com/SyntheticOnyx/OnyxRecruitmentHelper">Repository</a> · <a href="https://github.com/SyntheticOnyx/OnyxRecruitmentHelper/releases">Builds</a>
       </p>
       <br/>
     </td>
