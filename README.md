@@ -18,7 +18,7 @@
 
 I build **2D games, gameplay mechanics, and game-related systems**, combining code with custom 2D visuals. Alongside game development, I occasionally release lightweight standalone utilities and automation tools built out of personal curiosity.
 
-- **Game Development:** Gameplay loops, state machines, 2D physics, tilemap systems, and custom tooling in **C#**, **GDScript**, **GML**, and **JavaScript**.
+- **Game Development:** Gameplay loops, state machines, 2D physics, tilemap systems, and custom tooling in **C#**, **GDScript**, and **GML**.
 - **Art & Visuals:** **Pixel Art**, **2D Animation**, **2D Vector Art**, and foundational **3D Modeling** for game assets and prototyping.
 - **Side Utilities:** Occasional lightweight Windows tools—not my main focus, just side experiments shared openly.
 
@@ -41,7 +41,7 @@ I build **2D games, gameplay mechanics, and game-related systems**, combining co
   <tr>
     <td width="50%" valign="top">
       <br/>
-      <p><strong><a href="https://github.com/SyntheticOnyx/OnyxClicker">[Onyx Clicker]</a></strong></p>
+      <p><strong><a href="https://github.com/SyntheticOnyx/OnyxClicker">Onyx Clicker</a></strong></p>
       <p>A clean, fast, and open-source WPF Auto Clicker for Windows featuring customizable hotkeys, variable intervals, and human-like click hold.</p>
       <p>
         <code>C#</code> · <code>GNU GPL3</code><br/>
@@ -51,7 +51,7 @@ I build **2D games, gameplay mechanics, and game-related systems**, combining co
     </td>
     <td width="50%" valign="top">
       <br/>
-      <p><strong><a href="https://github.com">[Onyx Recruitment Helper]</a></strong></p>
+      <p><strong><a href="https://github.com">Onyx Recruitment Helper</a></strong></p>
       <p>An open-source Arknights recruitment helper for Windows built with C# and WPF (.NET 10), featuring instant screen-tag OCR and rarity-sorted operator combinations.</p>
       <p>
         <code>C#</code> · <code>MIT</code><br/>
